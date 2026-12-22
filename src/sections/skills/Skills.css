@@ -1,0 +1,257 @@
+.skills-section {
+    width: 100%;
+    min-height: 100vh;
+    background: #f4f2ed;
+    color: #252525;
+    overflow: hidden;
+}
+
+.skills-heading {
+    margin-bottom: 55px;
+}
+
+.skills-heading>span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #85847f;
+}
+
+.skills-heading h2 {
+    font-size: clamp(38px, 6vw, 72px);
+    letter-spacing: -3px;
+    font-weight: 600;
+    margin: 18px 0;
+}
+
+.skills-heading h2 span {
+    color: #6498dc;
+}
+
+.skills-heading p {
+    color: #85847f;
+    font-size: 14px;
+}
+
+.skills-field {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    border-top: 1px solid rgba(37, 37, 37, 0.12);
+    border-bottom: 1px solid rgba(37, 37, 37, 0.12);
+    overflow: hidden;
+}
+
+.skill-bubble {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 7px;
+
+    background: #F6E58D;
+    border: 1px solid rgba(37, 37, 37, 0.2);
+    box-shadow: 0 8px 20px rgba(37, 37, 37, 0.12);
+
+    font-size: 10px;
+    font-weight: 600;
+    color: #171717;
+
+    will-change: transform;
+    transform: translate3d(var(--move-x, 0px),
+            var(--move-y, 0px),
+            0);
+    transition: transform 0.18s ease-out, box-shadow 0.3s ease;
+}
+
+/* Black balls */
+
+.bubble-2,
+.bubble-4,
+.bubble-6,
+.bubble-8,
+.bubble-10 {
+    background: #171717;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.skill-bubble:hover {
+    box-shadow: 0 12px 25px rgba(37, 37, 37, 0.2);
+}
+
+.bubble-1 {
+    left: 8%;
+    top: 15%;
+}
+
+.bubble-2 {
+    left: 25%;
+    top: 35%;
+}
+
+.bubble-3 {
+    left: 43%;
+    top: 12%;
+}
+
+.bubble-4 {
+    left: 62%;
+    top: 34%;
+}
+
+.bubble-5 {
+    left: 80%;
+    top: 13%;
+}
+
+.bubble-6 {
+    left: 15%;
+    top: 65%;
+}
+
+.bubble-7 {
+    left: 38%;
+    top: 68%;
+}
+
+.bubble-8 {
+    left: 58%;
+    top: 65%;
+}
+
+.bubble-9 {
+    left: 75%;
+    top: 70%;
+}
+
+.bubble-10 {
+    left: 90%;
+    top: 43%;
+}
+
+.empty-bubble {
+    width: 42px;
+    height: 42px;
+    background: #F6E58D;
+    border: 1px dashed #171717;
+    color: #171717;
+    font-size: 20px;
+    box-shadow: none;
+}
+
+.empty-2,
+.empty-4 {
+    background: #171717;
+    color: #F6E58D;
+    border: 1px dashed #F6E58D;
+}
+
+.empty-1 {
+    left: 18%;
+    top: 10%;
+}
+
+.empty-2 {
+    left: 48%;
+    top: 45%;
+}
+
+.empty-3 {
+    left: 70%;
+    top: 12%;
+}
+
+.empty-4 {
+    left: 88%;
+    top: 75%;
+}
+
+.skills-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 22px;
+    color: #85847f;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+}
+
+@media (max-width: 768px) {
+    .skills-section {
+        padding: 85px 6%;
+    }
+
+    .skills-field {
+        height: 480px;
+    }
+
+    .skill-bubble {
+        width: 58px;
+        height: 58px;
+        font-size: 9px;
+    }
+
+    .bubble-1 {
+        left: 5%;
+        top: 8%;
+    }
+
+    .bubble-2 {
+        left: 38%;
+        top: 8%;
+    }
+
+    .bubble-3 {
+        left: 72%;
+        top: 12%;
+    }
+
+    .bubble-4 {
+        left: 15%;
+        top: 34%;
+    }
+
+    .bubble-5 {
+        left: 55%;
+        top: 32%;
+    }
+
+    .bubble-6 {
+        left: 5%;
+        top: 62%;
+    }
+
+    .bubble-7 {
+        left: 38%;
+        top: 58%;
+    }
+
+    .bubble-8 {
+        left: 73%;
+        top: 60%;
+    }
+
+    .bubble-9 {
+        left: 20%;
+        top: 82%;
+    }
+
+    .bubble-10 {
+        left: 75%;
+        top: 83%;
+    }
+
+    .empty-bubble {
+        width: 35px;
+        height: 35px;
+    }
+
+    .skills-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

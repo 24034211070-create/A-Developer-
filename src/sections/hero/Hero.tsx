@@ -95,7 +95,7 @@ export default function Hero() {
         <div className="hero-image-wrap">
           <div className="hero-image">
             <div className="hero-image-overlay" />
-            <span className="image-caption">MAULIK / PORTRAIT</span>
+            <span className="image-caption">AKIL / PORTRAIT</span>
           </div>
         </div>
 
@@ -125,8 +125,8 @@ export default function Hero() {
       {/* NAME AT THE BOTTOM OF HERO */}
       <div className="hero-name-window" aria-label="Maulik Prajapati">
         <div className="hero-name-track">
-          <span>MAULIK PRAJAPATI</span>
-          <span aria-hidden="true">MAULIK PRAJAPATI</span>
+          <span>AKIL ATHANIYA</span>
+          <span aria-hidden="true">AKIL ATHANIYA</span>
         </div>
       </div>
 

@@ -136,7 +136,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>© 2026 MAULIK PRAJAPATI. ALL RIGHTS RESERVED.</p>
+          <p>© 2026 AKIL ATHANIYA. ALL RIGHTS RESERVED.</p>
 
           <span className="footer-made-text">
             DESIGNED & DEVELOPED WITH PASSION
